@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title> Bantam Strums Admin</title>
+    <!-- from bantam strums header-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="icon" type="svg/x-icon" href="favicon.svg">
+
+    <!-- Required meta tags -->
+   
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!--Bootstrap 5 icons CDN-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="adminstyle.css">
+  </head>
+  <body>
+    <!-- Header Prototype (Responsive)-->
+    <div class="header" id="header_prototype">
+        <i class="fa-solid fa-guitar" id="logo">Bantam Strums Admin</i>
+        <div class="header-right" id="headeropt">
+            <a class="active" href="index.html" id="adhome"><img src="home.svg" id="homeicon"></img> Home</a>
+        </div>
+    </div>
+<!-- first Section-->
+    <section class="p-3">
+
+        <div class="row">
+            <div class="col-12">
+                <button id="addButton" class="btn btn-primary newUser" data-bs-toggle="modal" data-bs-target="#userForm"><img src="new.svg" id="newIcon">Add New Product</button>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <table class="table table-striped table-hover mt-3 text-center table-bordered">
+
+                    <thead>
+                        <tr>
+                            <th>Product Number</th>
+                            <th>Picture</th>
+                            <th>Product Name</th>
+                            <th>Price</th>
+                            <th style="width: 20%">Description</th>
+                            <th>Category</th>
+                            <th>In Stock</th>
+                            <th>Ratings</th>
+                            <th>Reviews</th>
+                            <th style="width: 15%">Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="data"></tbody>
+
+                </table>
+            </div>
+        </div>
+
+    </section>
+    <!-- end of first Section-->
+
+
+    <!--Modal Form-->
+    <div class="modal fade" id="userForm">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header" id="formHead">
+                    <h4 id="formTitle">Enter Product Details</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <form action="#" id="myForm">
+
+                        <!-- This is a card holder for the image upload-->
+
+                        <div class="card" id="imgcard">
+                            <label for="imgInput" class="upload">
+                                <input type="file" name="" id="imgInput">
+    
+                            </label>
+                            <img src="upload.png" height="150" width="150" id="imgplaceholder" alt="imgplchol" class="img">
+                        </div>
+
+                        <div class="inputField">
+                            <div>
+                                <label for="name">Product Name</label>
+                                <input type="text" name="" id="name" placeholder="E.g Enter Guitar Brand and Model">
+                            </div>
+                            <div>
+                                <label for="price">Price</label>
+                                <input type="text" name="" id="price" placeholder="E.g Enter Price in GBP £">
+                            </div>
+                            <div>
+                                <label for="description">Description</label>
+                                <input type="text" name="" id="description" placeholder="E.g Maple Fretboard, Solid Sitka Spuce Top" >
+                            </div>
+                            <div>
+                                <label for="category">Category</label>
+                                <input type="text" name="" id="category" placeholder="E.g. Electric, Acoustic or Classical">
+                            </div>
+                            <div>
+                                <label for="availability">In Stock</label>
+                                <input type="text" name="" id="availability" placeholder="E.g Enter max available units from inventory">
+                            </div>
+                            <div>
+                                <label for="ratings">Ratings</label>
+                                <input type="text" name="" id="ratings" placeholder="E.g Enter number of ratings">
+                            </div>
+                            <div>
+                                <label for="reviews">Reviews</label>
+                                <input type="text" name="" id="reviews"placeholder="E.g Enter Average Reviews">
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" id="fclose">Close</button>
+                    <button type="submit" form="myForm" class="btn btn-primary submit" id="fsubmit">Submit</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--Read Data Modal-->
+    <div class="modal fade" id="readData">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header" id="view">
+                    <h4 class="modal-title">Product Profile</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <form action="#" id="myForm">
+
+                        <div class="card imgholder" id="viewImg" >
+                            <img src="./image/Profile Icon.webp" alt=""class="showImg" >
+                        </div>
+
+                        <div class="inputField">
+                            <div>
+                                <label for="name">Product Name</label>
+                                <input type="text" name="" id="showName" disabled>
+                            </div>
+                            <div>
+                                <label for="price">Price in GBP £</label>
+                                <input type="text" name="" id="showPrice" disabled>
+                            </div>
+                            <div>
+                                <label for="description">Description</label>
+                                <input type="text" name="" id="showDescription" disabled>
+                            </div>
+                            <div>
+                                <label for="category">Category</label>
+                                <input type="text" name="" id="showCategory" disabled>
+                            </div>
+                            <div>
+                                <label for="availability">In Stock</label>
+                                <input type="text" name="" id="showAvailability" disabled>
+                            </div>
+                            <div>
+                                <label for="ratings"> Ratings </label>
+                                <input type="text" name="" id="showRatings" disabled>
+                            </div>
+
+                            <div>
+                                <label for="reviews">Reviews</label>
+                                <input type="data" name="" id="showReviews" disabled>
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+    <script src="admin_app.js"></script>
+  </body>
+</html>

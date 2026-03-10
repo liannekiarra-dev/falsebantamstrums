@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+        <title> Bantam Strums Home</title>
+        <!-- favicon declaration-->
+        <link rel="icon" type="svg/x-icon" href="favicon.svg">
+        <link rel="stylesheet" href="indexstyle.css">
+        <!-- Bootstrap Libraries-->
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+  <!-- JavaScript Coding for Dynamic Functionality-->
+  <script src="index_app.js">
+    </script>
+    </head>
+    <body>
+        <!-- Header Prototype (Responsive)-->
+        <div class="header" id="header_prototype">
+            <i class="fa-solid fa-guitar" id="logo">Bantam Strums</i>
+            <div class="header-right" id="headeropt">
+                <a class="active" href="index.html" id="homebtn"> Home</a> 
+                <a href="admin.html" id="adminbtn">Admin Dashboard</a> 
+                <a href="about.html" id="aboutbtn"> About</a>   
+            </div>
+        </div>
+
+        <div id="myBtnContainer">
+          <button id="sa" type="button" class="btn active" onclick="filterSelection('All')"> Show all</button>
+          <button id="acoustic" type="button" class="btn" onclick="filterSelection('acoustic')"> Acoustic</button>
+          <button id="classical" type="button" class="btn" onclick="filterSelection('classical')"> Classical</button>
+          <button id="electric" type="button" class="btn" onclick="filterSelection('electric')"> Electric</button>
+          <button id="signature" type="button" class="btn" onclick="filterSelection('signature')"> Signature</button>
+        </div>
+
+        <!-- Home Body (Responsive Column Cards)-->
+        <div class="row" id="testrow1">
+
+          <div class="all electric">
+            <div class="column">
+              <div class="card" id="myCard">
+                <img class="responsive myimage" src="fender1.jpg" alt="image1" >
+                <h3>Fender Stratocaster</h3>
+                <p>Solid Sitka Spruce Top</p>
+                <p>D'Addario Strings</p>
+                <div class="row">
+                  <p> £1,750</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+       
+          <div class="all classical">
+            <div class="column">
+              <div class="card" id="myCard2">
+                <img class="responsive image" src="taylor1.jpg" alt="image2" >
+                <h3>Taylor Nylon Cutaway</h3>
+                <p>Spruce Top Cutaway</p>
+                <p>Ebony Fretboard, Gold Tuners</p>
+                <div class="row">
+                  <p> £3,200</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="all electric">
+            <div class="column">
+              <div class="card" id="myCard3">
+                <img class="responsive image" src="fender2.jpg" alt="image3" >
+                <h3>Fender Sunrise Strat</h3>
+                <p>Ebony Fretboard</p>
+                <p>Solid Spruce</p>
+                <div class="row">
+                  <p> £1,900</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="all signature">
+            <div class="column">
+              <div class="card" id="myCard4">
+                <img class="responsive image" src="epiphone1.jpg" alt="image4" >
+                <h3>Gibson Elvis Jumbo</h3>
+                <p>Solid Spruce Top</p>
+                <p>Black and Ebony Fretboard</p>
+                <div class="row">
+                  <p> £3,500</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+    </div>
+          <!-- margin for new row-->
+        <div class="row" id="testrow2">
+
+          <div class="all electric">
+            <div class="column">
+              <div class="card" id="myCard5">
+                <img class="responsive image" src="fender4.jpg" alt="image5" >
+                <h3>Fender Sunset Telecaster</h3>
+                <p>Solid Spruce Body</p>
+                <p>Maple Fretboard</p>
+                <div class="row">
+                  <p> £1,200</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="all electric">
+            <div class="column">
+              <div class="card" id="myCard6">
+                <img class="responsive image" src="prs1.jpg" alt="image2" >
+                <h3>PRS Hollowbody</h3>
+                <p>Spruce Top Cutaway</p>
+                <p>Bird Inlays</p>
+                <div class="row">
+                  <p> £2,500</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="all electric">
+            <div class="column">
+              <div class="card" id="myCard7">
+                <img class="responsive image" src="fender3.jpg" alt="image3">
+                <h3>Fender Telecaster</h3>
+                <p>Maple Fretboard</p>
+                <p>Solid Spruce</p>
+                <div class="row">
+                  <p> £3,000</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="all electric">
+            <div class="column">
+              <div class="card" id="myCard8">
+                <img class="responsive image" src="gibson2.jpg" alt="image4">
+                <h3>The Dot Cherry Red</h3>
+                <p>Solid Spruce Top</p>
+                <p> Ebony Fretboard</p>
+                <div class="row">
+                  <p> £1,000</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="row" id="testrow3">
+
+          <div class="all acoustic">
+            <div class="column">
+              <div class="card" id="myCard9">
+                <img class="responsive image" src="martin1.jpg" alt="image5">
+                <h3>Acoustic Martin Guitar</h3>
+                <p>Solid Spruce Body</p>
+                <p>Rosewood Fretboard</p>
+                <div class="row">
+                  <p> £1,800</p>
+                  <a class="btn btn-primary" href="view.html" >View Product</a>
+                </div>
+              </div>
+            </div>
+          </div>
+       
+        <div class="all acoustic">
+          <div class="column">
+            <div class="card" id="myCard10">
+              <img class="responsive image" src="lakewood1.jpg" alt="image5">
+              <h3>Lakewood Acoustic</h3>
+              <p>Triple Sitka</p>
+              <p>Rosewood Fretboard</p>
+              <div class="row">
+                <p> £5,000</p>
+                <a class="btn btn-primary" href="view.html" >View Product</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="all classical">
+          <div class="column">
+            <div class="card" id="myCard11">
+              <img class="responsive image" src="takamine1.jpg" alt="image5">
+              <h3>Nylon Takamine Cutaway</h3>
+              <p>Cedar Top</p>
+              <p>Rosewood Fretboard</p>
+              <div class="row">
+                <p> £270.00</p>
+                <a class="btn btn-primary" href="view.html" >View Product</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      <div class="all acoustic">
+        <div class="column">
+          <div class="card" id="myCard12">
+            <img class="responsive image" src="adamas1.jpg" alt="image5">
+            <h3>Adamas Roundback</h3>
+            <p>Solid Mahogany</p>
+            <p>Ebony Fretboard</p>
+            <div class="row">
+              <p> £2,400</p>
+              <a class="btn btn-primary" href="view.html" >View Product</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </body>
+</html>
